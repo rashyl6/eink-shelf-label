@@ -1,0 +1,23 @@
+# keys and passwords
+config.env
+secret/
+erase.token
+key.hex
+# contains the key: built firmware and the image inside the writer
+5-bluetooth/out/
+5-bluetooth/flasher/gen/
+# read from your own chip: unique ID, panel memory
+backup/
+*.log
+battery.csv
+panel_memory.bin
+# built
+.pio/
+.t*
+.swdtest*
+__pycache__/
+*.elf
+4-first-picture/panel/panel.bin
+4-first-picture/panel/planes.bin
+4-first-picture/panel/picture.png
+4-first-picture/src/program.h

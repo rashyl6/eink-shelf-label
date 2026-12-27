@@ -6,7 +6,7 @@ This used to be a price tag on a shop shelf. It now runs its own firmware, gets 
 
 This was my first soldering project. I described what I wanted, and Claude wrote the code and ran the tests.
 
-> **Status:** working. This page is the write-up. The source code is not in here yet, see [What is missing](#what-is-missing).
+> **Status:** the write-up and the source code are both here. The original runs on a real label. This cleaned copy of the code has passed its builds and simulations, but has not been tried on hardware.
 
 ## The label
 
@@ -115,13 +115,31 @@ The label listens for contact every 10 seconds. These figures are **estimates fo
 - **A few metres matter.** The first range test failed. Moving the label closer to the computer fixed the signal.
 - **Do all testing before cutting.** Failed tests cost only time while the wires were still on.
 
-## What is missing
+## The code
 
-- The source code. It needs to be cleaned of private details before it can be added.
-- A licence. Parts of the firmware build on SESoid (GPL-3.0), so the code will need to follow that licence.
+> [!WARNING]
+> **Unlocking the chip erases the original program for good.** It cannot be saved first and there is no way back. You can end up with a dead label. Only do this to a label you own, and at your own risk.
+
+| Folder | What it is |
+|---|---|
+| [`1-pin-finder`](1-pin-finder) | Finds which test pads are the debug pins |
+| [`2-read-and-unlock`](2-read-and-unlock) | Reads the lock status, and unlocks the chip (this is the step that erases it) |
+| [`3-chip-check`](3-chip-check) | Checks the blank chip and asks the panel who it is, without high voltage |
+| [`4-first-picture`](4-first-picture) | Draws one picture from the label's working memory |
+| [`5-bluetooth`](5-bluetooth) | Boot loader, Bluetooth firmware, the program that writes it over the wires, and the sender |
+| [`tools`](tools) | Small helpers the other folders share |
+
+How to build and use it, step by step: **[BUILDING.md](BUILDING.md)**.
+
+- **Make your own key.** There is no key or password in here. You generate them yourself before the first build.
+- **Never share built firmware.** It contains your secret key and a closed Silicon Labs library that may not be passed on this way. Share the source instead.
+
+## Licence
+
+GPL-3.0-or-later, see [LICENSE](LICENSE). Who made what, and the few exceptions: [CREDITS.md](CREDITS.md).
 
 ## Thanks to
 
-- **SESoid** by steanlab (GPL-3.0): the base for the Bluetooth firmware.
+- [**SESoid**](https://github.com/steanlab/SESoid) by steanlab (GPL-3.0): the base for the Bluetooth firmware.
 - [**hacking-imagotags**](https://github.com/georgestephanis/hacking-imagotags) by georgestephanis: how unlocking works on a similar label.
-- **PDLS_EXT3_Basic_Global** by Pervasive Displays: public driver code for related screens.
+- [**PDLS_EXT3_Basic_Global**](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Global) by Pervasive Displays: public driver code for related screens.

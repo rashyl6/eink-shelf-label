@@ -1,0 +1,6 @@
+# On the computer that builds: platformio also has to be installed (pip install platformio)
+pillow
+ziglang
+unicorn
+# On the computer that talks to the label over Bluetooth
+bleak

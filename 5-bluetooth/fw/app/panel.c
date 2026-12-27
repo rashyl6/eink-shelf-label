@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): state machine after SESoid, https://github.com/steanlab/SESoid (commit 84104ff). Changed December 2026.
+// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): state machine after SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff). Changed December 2026.
 // 4.37" black/white/red panel (E2437JS0C2, 480x176), non-blocking. Licence: GPL-3.0-or-later.
 // Same commands, order, waiting times and checks as 4-first-picture/panel/panel.c, which drew the first picture on the label (22.4 s, no error).
 // It takes the commands from Pervasive Displays' own drivers. No voltage, booster or timing value is sent. The panel's memory is read four times (twice slowly) and

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/SESoid (commit 84104ff).
+// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff).
 // Changed for this label, December 2026: supply also measured while the panel's converter runs.
 // SES V300 (not badge154): battery monitoring. The five CR2450 cells are in parallel and the chip runs directly from them, so the chip's own supply
 // (AVDD, read by the IADC through its AVDD/4 input) is the battery voltage. It is measured a few seconds after power-up and then every

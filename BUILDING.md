@@ -54,4 +54,4 @@ Each folder has `build.sh` (simulation first, then the program for the XIAO; fla
 It reads the panel's own memory and compares setting (`CF 0D`) and checksum (`OTP_SUM`) with our panel before it uses high voltage. A label of the same type can hold other data, for example from another production batch; we have only seen one. `run.sh` then ends with `panel-refused`, prints the setting and the four checksums and saves the memory as `backup/*/otp.bin`. Go on only if all four checksums are the same and the setting is `CF 0D`; then put your checksum in **both** `4-first-picture/panel/panel.c` and `5-bluetooth/fw/app/panel.c`. With another setting, find the panel's data sheet first.
 
 ## Licence
-GPL-3.0-or-later, see [LICENSE](LICENSE). The Bluetooth part is built on [SESoid](https://github.com/steanlab/SESoid) by Siarhei Besarab (steanlab). Who made what, and the exceptions: [CREDITS.md](CREDITS.md).
+GPL-3.0-or-later, see [LICENSE](LICENSE). The Bluetooth part is built on [SESoid](https://github.com/steanlab/gecko-slide) by Siarhei Besarab (steanlab). Who made what, and the exceptions: [CREDITS.md](CREDITS.md).

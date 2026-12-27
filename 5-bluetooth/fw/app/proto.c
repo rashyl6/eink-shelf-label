@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): upload scheme after SESoid, https://github.com/steanlab/SESoid (commit 84104ff). Changed December 2026.
+// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): upload scheme after SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff). Changed December 2026.
 // Command and upload protocol, see proto.h. Licence: GPL-3.0-or-later. Ring buffer of pages after SESoid's ble_up.c (steanlab).
 #include <string.h>
 #include "proto.h"

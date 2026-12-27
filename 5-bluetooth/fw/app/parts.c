@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): pins and parts after SESoid, https://github.com/steanlab/SESoid (commit 84104ff). Changed December 2026.
+// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): pins and parts after SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff). Changed December 2026.
 // Parts that may or may not be fitted: external flash and NFC chip. Asked at every start, nothing is assumed. Licence: GPL-3.0-or-later.
 // Pins from SESoid's docs/HARDWARE.md (5.9" GU510): flash CS PA5, CLK PA0, MOSI PB0, MISO PA4; NFC supply PC5, SDA PD2, SCL PD3, field detect PA8.
 #include "em_device.h"

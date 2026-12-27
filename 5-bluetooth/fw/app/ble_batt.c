@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/SESoid (commit 84104ff).
+// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff).
 // Changed for this label, December 2026: supply also measured while the panel's converter runs; host test hooks.
 // SES V300 (not badge154): battery monitoring, see ble_batt.h
 #include "ble_batt.h"

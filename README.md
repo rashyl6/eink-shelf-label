@@ -140,6 +140,6 @@ GPL-3.0-or-later, see [LICENSE](LICENSE). Who made what, and the few exceptions:
 
 ## Thanks to
 
-- [**SESoid**](https://github.com/steanlab/SESoid) by steanlab (GPL-3.0): the base for the Bluetooth firmware.
+- [**SESoid**](https://github.com/steanlab/gecko-slide) by steanlab (GPL-3.0; the repository is now called gecko-slide): the base for the Bluetooth firmware.
 - [**hacking-imagotags**](https://github.com/georgestephanis/hacking-imagotags) by georgestephanis: how unlocking works on a similar label.
 - [**PDLS_EXT3_Basic_Global**](https://github.com/PervasiveDisplays/PDLS_EXT3_Basic_Global) by Pervasive Displays: public driver code for related screens.

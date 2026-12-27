@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/SESoid (commit 84104ff).
+// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff).
 // Changed for this label, December 2026, see below.
 // Label application: Bluetooth, sleep, confirmation of updates. Licence: GPL-3.0-or-later.
 // Based on SESoid's app.c and main.c (Copyright (c) 2026 Siarhei Besarab, steanlab): RAIL event handling and the advertising loop.

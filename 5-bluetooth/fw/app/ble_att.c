@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/SESoid (commit 84104ff).
+// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff).
 // Changed for this label, December 2026, see below.
 // L2CAP/ATT server from SESoid (Copyright (c) 2026 Siarhei Besarab, steanlab), GPL-3.0-or-later, cut down for the label, see ble_att.h
 #include <string.h>

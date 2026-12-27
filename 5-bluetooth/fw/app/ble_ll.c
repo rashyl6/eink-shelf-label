@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/SESoid (commit 84104ff).
+// Copyright (c) 2026 Siarhei Besarab (steanlab), from SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff).
 // Changed for this label, December 2026: ll_drop() added.
 // SES V300, BLE stage 2: own BLE link layer (slave role) on RAIL.
 //

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): upload scheme after SESoid, https://github.com/steanlab/SESoid (commit 84104ff). Changed December 2026.
+// Parts Copyright (c) 2026 Siarhei Besarab (steanlab): upload scheme after SESoid, https://github.com/steanlab/gecko-slide (commit 84104ff). Changed December 2026.
 // Command and upload protocol of the label. Licence: GPL-3.0-or-later. The chunk/page scheme follows SESoid's ble_up.c.
 //
 // Everything that changes something carries a code made with the label's 32 byte key (HMAC-SHA-256). The nonce is new for every

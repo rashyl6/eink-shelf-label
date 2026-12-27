@@ -5,13 +5,13 @@ The repository as a whole is GPL-3.0-or-later. Files without a line below were w
 ## Code from others in this repository
 | Files | From | Licence |
 |---|---|---|
-| `5-bluetooth/fw/app/ble_diag.h` (unchanged), `ble_ll.c`, `ble_ll.h`, `ble_batt.c`, `ble_batt.h`, `ble_att.c`, `ble_att.h` (changed), `ble_sys.h`, `ble_up.h` (cut down) | [SESoid](https://github.com/steanlab/SESoid), commit 84104ff, Copyright (c) 2026 Siarhei Besarab (steanlab) | GPL-3.0-or-later |
+| `5-bluetooth/fw/app/ble_diag.h` (unchanged), `ble_ll.c`, `ble_ll.h`, `ble_batt.c`, `ble_batt.h`, `ble_att.c`, `ble_att.h` (changed), `ble_sys.h`, `ble_up.h` (cut down) | [SESoid](https://github.com/steanlab/gecko-slide), commit 84104ff, Copyright (c) 2026 Siarhei Besarab (steanlab) | GPL-3.0-or-later |
 | `5-bluetooth/fw/app/app.c` (radio events, advertising loop), `panel.c` (state machine), `proto.c`, `proto.h` (upload scheme), `parts.c` (pins) | written for this label, with parts from or modelled on SESoid | GPL-3.0-or-later |
 | `5-bluetooth/web/index.html`, `sender/esl_send.py` | own code; idea and Bluetooth service layout from SESoid, and a few short passages of the page follow SESoid's page | GPL-3.0-or-later |
 | `5-bluetooth/fw/config/sl_device_init_dcdc_config.h` | Gecko SDK 4.4.1, Copyright 2022 Silicon Laboratories Inc. One value changed, marked in the file | Zlib (its own header; fits GPL-3.0) |
 | `LICENSE` | Free Software Foundation | verbatim copies allowed |
 
-SESoid's author also offers a commercial licence; ask there, not here.
+SESoid's repository was renamed to gecko-slide; both names mean the same project. Its author also offers a commercial licence; ask there, not here.
 
 ## How the screen driver came about
 The driver is in `4-first-picture/panel/panel.c` and `5-bluetooth/fw/app/panel.c`. It was written from scratch for this label (by Claude, for this project) after reading Pervasive Displays' public drivers and the UC8253 data sheet. It takes only facts from them: the command numbers, their order, the values sent, the waiting times and the place of the panel setting in the panel's memory. No code, comment or table was copied. The checks before high voltage, the switching off and the refusal of unknown panels are our own. The version in `5-bluetooth` also uses the state machine style of SESoid's `ble_panel.c` (GPL-3.0-or-later).

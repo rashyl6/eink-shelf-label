@@ -1,4 +1,4 @@
-# A second life for an e-ink shelf label
+# A second life for an e-ink shelf label (SES-imagotag / VUSION VSway 4.5 BWR GU510)
 
 ![The label in a wooden frame, showing a drawn face with sunglasses and the word "Sigma"](images/framed-label.jpg)
 
@@ -107,6 +107,12 @@ The label listens for contact every 10 seconds. These figures are **estimates fo
 | 1 | 6.8 years | 5.6 to 7.4 |
 | 4 | 3.8 years | 2.5 to 4.7 |
 | 24 | 1.0 year | 0.6 to 1.4 |
+
+## What is not tested
+
+- **A real power loss or brown-out.** The 12 hard resets were made with the reset wire. The battery is soldered in place and was never disconnected.
+- **Sleep current.** It has not been measured, so the battery life above is only an estimate.
+- **Other labels.** The original ran on one single label, and this cleaned copy of the code has not been tried on hardware.
 
 ## What I learned
 
